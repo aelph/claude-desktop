@@ -2,7 +2,7 @@
 # Repackaged from Anthropic's official Debian package.
 
 pkgname=claude-desktop
-pkgver=19.39161.4
+pkgver=19.39161.7
 pkgrel=1
 pkgdesc='Desktop application for Claude.ai (official build, repackaged from .deb)'
 arch=('x86_64')
@@ -41,7 +41,7 @@ optdepends=(
 options=('!strip' '!debug')
 _repo='https://downloads.claude.ai/claude-desktop/apt/stable'
 source_x86_64=("${pkgname}_${pkgver}_amd64.deb::${_repo}/pool/main/c/${pkgname}/${pkgname}_${pkgver}_amd64.deb")
-sha256sums_x86_64=('ddd61c133cdafbc7b025a6ef030efe71c2fc99fb78bab394f346dba8a4a686a5')
+sha256sums_x86_64=('e16e367db914e2976f631c686d8faeb0572fc1f78382d10f33526883730c6dba')
 
 prepare() {
   mkdir -p data
